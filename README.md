@@ -1,3 +1,4 @@
+
 # MedExTracker (Phases 1 to 4)
 
 Next.js 16 + Supabase. So far: login, staff permissions, inventory, expiry and low-stock alerts, POS (FEFO), invoices, returns, invoice settings, suppliers, purchases, customers and credit, prescriptions, refill reminders, expenses, profit and loss, cash closing, reports.
@@ -41,3 +42,5 @@ A new pharmacy gets no free trial: access starts after it buys a plan. To give f
 ## Backup
 Supabase Pro, Team and Enterprise plans back up daily on their own. On a free project, back up yourself: `DB_URL=... ./scripts/backup.sh`
 The database backup does not include prescription photos (Storage); download those separately.
+=======
+# medex_tracker
